@@ -147,7 +147,7 @@
     },
     {
       "parameters": {
-        "fromEmail": "ThingsWillWorkOut@email.com",
+        "fromEmail": "your-email@example.com",
         "toEmail": "your-email@example.com",
         "subject": "Tech Digest for the Day",
         "html": "={{ $json.text }}",
